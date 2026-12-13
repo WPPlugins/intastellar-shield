@@ -1,0 +1,530 @@
+# Copyright (C) 2026 Intastellar Solutions
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-09T14:22:43+00:00\n"
+"Project-Id-Version: Intastellar Shield 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.intastellar.eu\n"
+"X-Domain: intastellar-shield\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: intastellar-shield.php:3
+msgid "Intastellar Shield"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: intastellar-shield.php:4
+msgid "https://www.intastellarconsents.com/shield"
+msgstr ""
+
+#. Description of the plugin
+#: intastellar-shield.php:5
+msgid "Free spam protection for comments, login, registration and contact forms. No puzzles, no cookies, data stored in the EU."
+msgstr ""
+
+#. Author of the plugin
+#: intastellar-shield.php:9
+msgid "Intastellar Solutions"
+msgstr ""
+
+#. Author URI of the plugin
+#: intastellar-shield.php:10
+msgid "https://www.intastellar.eu"
+msgstr ""
+
+#: includes/class-intashield-admin.php:78
+msgid "Settings"
+msgstr ""
+
+#: includes/class-intashield-admin.php:119
+msgid "The site key should be \"shk_\" followed by 32 letters and numbers. It wasn't saved."
+msgstr ""
+
+#: includes/class-intashield-admin.php:131
+msgid "The secret key should be \"shs_\" followed by 48 letters and numbers. It wasn't saved."
+msgstr ""
+
+#: includes/class-intashield-admin.php:186
+msgid "Testing…"
+msgstr ""
+
+#: includes/class-intashield-admin.php:187
+msgid "The test didn't run. Reload the page and try again."
+msgstr ""
+
+#. translators: %s: product name
+#: includes/class-intashield-admin.php:220
+#, php-format
+msgid "%s doesn't protect any forms yet: add your site key and secret key."
+msgstr ""
+
+#: includes/class-intashield-admin.php:225
+msgid "Add keys"
+msgstr ""
+
+#: includes/class-intashield-admin.php:246
+#: includes/class-intashield-admin.php:261
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/class-intashield-admin.php:278
+msgid "Site key: missing."
+msgstr ""
+
+#: includes/class-intashield-admin.php:281
+msgid "Site key: this doesn't look like a site key (\"shk_\" followed by 32 letters and numbers)."
+msgstr ""
+
+#: includes/class-intashield-admin.php:283
+msgid "Site key: format OK."
+msgstr ""
+
+#: includes/class-intashield-admin.php:287
+msgid "Secret key: missing."
+msgstr ""
+
+#. translators: %s: error message
+#: includes/class-intashield-admin.php:300
+#, php-format
+msgid "Can't reach Intastellar: %s"
+msgstr ""
+
+#: includes/class-intashield-admin.php:311
+msgid "Secret key: OK, Intastellar accepted it."
+msgstr ""
+
+#: includes/class-intashield-admin.php:314
+msgid "Secret key: wrong, or the site was removed. Copy it again from your Intastellar account."
+msgstr ""
+
+#. translators: 1: HTTP status code, 2: error codes
+#: includes/class-intashield-admin.php:319
+#, php-format
+msgid "Unexpected answer from Intastellar (HTTP %1$d: %2$s). Try again in a minute."
+msgstr ""
+
+#: includes/class-intashield-admin.php:343
+msgid "WordPress"
+msgstr ""
+
+#: includes/class-intashield-admin.php:345
+#: includes/class-intashield-plugin.php:208
+msgid "Comments"
+msgstr ""
+
+#: includes/class-intashield-admin.php:346
+#: includes/class-intashield-admin.php:363
+#: includes/class-intashield-plugin.php:209
+msgid "Login"
+msgstr ""
+
+#: includes/class-intashield-admin.php:347
+#: includes/class-intashield-admin.php:364
+#: includes/class-intashield-plugin.php:210
+msgid "Registration"
+msgstr ""
+
+#: includes/class-intashield-admin.php:348
+#: includes/class-intashield-admin.php:365
+#: includes/class-intashield-plugin.php:211
+msgid "Lost password"
+msgstr ""
+
+#: includes/class-intashield-admin.php:352
+msgid "Form plugins"
+msgstr ""
+
+#: includes/class-intashield-admin.php:354
+msgid "Added to every form. To place it yourself, put [intastellar_shield] in the form."
+msgstr ""
+
+#: includes/class-intashield-admin.php:357
+#: includes/class-intashield-plugin.php:215
+msgid "Elementor Pro forms"
+msgstr ""
+
+#: includes/class-intashield-admin.php:363
+msgid "My Account and checkout"
+msgstr ""
+
+#: includes/class-intashield-admin.php:366
+msgid "Checkout"
+msgstr ""
+
+#: includes/class-intashield-admin.php:366
+msgid "Classic checkout only: the block-based checkout isn't covered yet."
+msgstr ""
+
+#: includes/class-intashield-admin.php:447
+msgid "Free spam protection for your forms. Visitors see no puzzle: their browser solves a small task in the background, and each submission is checked with Intastellar before WordPress accepts it."
+msgstr ""
+
+#. translators: %d: number of forms
+#: includes/class-intashield-admin.php:457
+#, php-format
+msgid "Protecting %d form type"
+msgid_plural "Protecting %d form types"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-intashield-admin.php:464
+msgid "No forms switched on"
+msgstr ""
+
+#: includes/class-intashield-admin.php:466
+msgid "Not set up yet"
+msgstr ""
+
+#: includes/class-intashield-admin.php:480
+msgid "Keys"
+msgstr ""
+
+#: includes/class-intashield-admin.php:481
+msgid "Get free keys"
+msgstr ""
+
+#. translators: 1: link to inta.dev, 2: product name
+#: includes/class-intashield-admin.php:487
+#, php-format
+msgid "Get your keys for free on %1$s. Intastellar Consents customers find them in the platform under %2$s → Sites & keys."
+msgstr ""
+
+#: includes/class-intashield-admin.php:495
+msgid "Site key"
+msgstr ""
+
+#: includes/class-intashield-admin.php:497
+msgid "Public: it appears in your pages."
+msgstr ""
+
+#: includes/class-intashield-admin.php:501
+msgid "Secret key"
+msgstr ""
+
+#: includes/class-intashield-admin.php:507
+msgid "Set by INTA_SHIELD_SECRET in wp-config.php. Change it there."
+msgstr ""
+
+#: includes/class-intashield-admin.php:512
+msgid "Replace"
+msgstr ""
+
+#: includes/class-intashield-admin.php:516
+msgid "Remove the saved secret key"
+msgstr ""
+
+#: includes/class-intashield-admin.php:519
+msgid "Saved. Only the start is shown."
+msgstr ""
+
+#: includes/class-intashield-admin.php:522
+msgid "Private: it stays on your server. You can also set it in wp-config.php: define( 'INTA_SHIELD_SECRET', 'shs_…' );"
+msgstr ""
+
+#. translators: %s: this site's domain
+#: includes/class-intashield-admin.php:530
+#, php-format
+msgid "The keys only work on the domains listed on them: add %s (subdomains are covered). For local testing, add localhost."
+msgstr ""
+
+#: includes/class-intashield-admin.php:537
+msgid "Test connection"
+msgstr ""
+
+#: includes/class-intashield-admin.php:544
+msgid "What to protect"
+msgstr ""
+
+#: includes/class-intashield-admin.php:547
+msgid "Nothing is protected until both keys are saved."
+msgstr ""
+
+#: includes/class-intashield-admin.php:574
+msgid "The login check is off: INTA_SHIELD_DISABLE_LOGIN is set in wp-config.php."
+msgstr ""
+
+#: includes/class-intashield-admin.php:580
+msgid "Options"
+msgstr ""
+
+#: includes/class-intashield-admin.php:584
+msgid "Check the written message"
+msgstr ""
+
+#: includes/class-intashield-admin.php:584
+msgid "Send the form's fields to Intastellar to look for sales pitches, SEO and listing offers, fake phone numbers, link stuffing and repeated spam"
+msgstr ""
+
+#: includes/class-intashield-admin.php:585
+msgid "The text is checked in memory and not stored. Passwords, card numbers, nonces and tokens are never sent; login and lost-password forms send no fields."
+msgstr ""
+
+#: includes/class-intashield-admin.php:589
+msgid "Skip the check for logged-in users"
+msgstr ""
+
+#: includes/class-intashield-admin.php:589
+msgid "Applies to comments, contact forms and the checkout, not to login, registration or lost password."
+msgstr ""
+
+#: includes/class-intashield-admin.php:593
+msgid "If Intastellar can't be reached"
+msgstr ""
+
+#: includes/class-intashield-admin.php:595
+msgid "Let submissions through (recommended)"
+msgstr ""
+
+#: includes/class-intashield-admin.php:596
+msgid "Block them"
+msgstr ""
+
+#: includes/class-intashield-admin.php:598
+msgid "Logins always go through, so you can't be locked out."
+msgstr ""
+
+#: includes/class-intashield-admin.php:603
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-intashield-admin.php:611
+msgid "Good to know"
+msgstr ""
+
+#: includes/class-intashield-admin.php:613
+msgid "If you're ever locked out, add define( 'INTA_SHIELD_DISABLE_LOGIN', true ); to wp-config.php. Logins also go through when Intastellar can't be reached or the secret key is wrong."
+msgstr ""
+
+#: includes/class-intashield-admin.php:614
+msgid "Custom forms: put [intastellar_shield] (or intastellar_shield_render()) before the submit button and check the submission with intastellar_shield_verify()."
+msgstr ""
+
+#: includes/class-intashield-admin.php:615
+msgid "If your site sends a Content-Security-Policy, allow https://analytics.consentsmanagement.com in script-src and connect-src."
+msgstr ""
+
+#: includes/class-intashield-admin.php:651
+msgid "Last 50 checks"
+msgstr ""
+
+#: includes/class-intashield-admin.php:655
+#: includes/class-intashield-admin.php:745
+msgid "Passed"
+msgstr ""
+
+#: includes/class-intashield-admin.php:659
+#: includes/class-intashield-admin.php:747
+msgid "Blocked"
+msgstr ""
+
+#: includes/class-intashield-admin.php:663
+msgid "Top reasons for blocking"
+msgstr ""
+
+#: includes/class-intashield-admin.php:670
+#: includes/class-intashield-admin.php:726
+msgid "No checks yet."
+msgstr ""
+
+#. translators: %s: product name
+#: includes/class-intashield-admin.php:677
+#, php-format
+msgid "Open the %s dashboard"
+msgstr ""
+
+#: includes/class-intashield-admin.php:696
+msgid "Recent checks"
+msgstr ""
+
+#: includes/class-intashield-admin.php:701
+msgid "Clear"
+msgstr ""
+
+#: includes/class-intashield-admin.php:706
+msgid "The last 50 results on this site. No form content, IP addresses or email addresses are kept here."
+msgstr ""
+
+#. translators: %s: link to the Intastellar Shield dashboard
+#: includes/class-intashield-admin.php:710
+#, php-format
+msgid "To see more and mark results as \"This was spam\" or \"This wasn't spam\" (so the checks learn your site), open the %s."
+msgstr ""
+
+#. translators: %s: product name
+#: includes/class-intashield-admin.php:714
+#, php-format
+msgid "%s dashboard"
+msgstr ""
+
+#: includes/class-intashield-admin.php:722
+msgid "Recent checks cleared."
+msgstr ""
+
+#: includes/class-intashield-admin.php:732
+msgid "Time"
+msgstr ""
+
+#: includes/class-intashield-admin.php:733
+msgid "Form"
+msgstr ""
+
+#: includes/class-intashield-admin.php:734
+msgid "Result"
+msgstr ""
+
+#: includes/class-intashield-admin.php:735
+msgid "Reasons"
+msgstr ""
+
+#: includes/class-intashield-log.php:84
+msgid "Sent without a token (usually a bot posting directly)"
+msgstr ""
+
+#: includes/class-intashield-log.php:85
+msgid "Invalid token, or a token from another site"
+msgstr ""
+
+#: includes/class-intashield-log.php:86
+msgid "Token expired or already used"
+msgstr ""
+
+#: includes/class-intashield-log.php:87
+msgid "No secret key"
+msgstr ""
+
+#: includes/class-intashield-log.php:88
+msgid "Wrong secret key"
+msgstr ""
+
+#: includes/class-intashield-log.php:89
+msgid "Low score"
+msgstr ""
+
+#: includes/class-intashield-log.php:90
+msgid "Spam check unreachable"
+msgstr ""
+
+#: includes/class-intashield-log.php:91
+msgid "Filled in a hidden field"
+msgstr ""
+
+#: includes/class-intashield-log.php:92
+msgid "Sent too fast"
+msgstr ""
+
+#: includes/class-intashield-log.php:93
+msgid "Automated browser"
+msgstr ""
+
+#: includes/class-intashield-log.php:94
+msgid "Bot user agent"
+msgstr ""
+
+#: includes/class-intashield-log.php:95
+msgid "No mouse or keyboard use"
+msgstr ""
+
+#: includes/class-intashield-log.php:96
+msgid "Sent from a hosting network"
+msgstr ""
+
+#: includes/class-intashield-log.php:97
+msgid "Too many attempts"
+msgstr ""
+
+#: includes/class-intashield-log.php:98
+msgid "Spam message"
+msgstr ""
+
+#: includes/class-intashield-log.php:99
+msgid "Sales pitch"
+msgstr ""
+
+#: includes/class-intashield-log.php:100
+msgid "Advertises the sender's website"
+msgstr ""
+
+#: includes/class-intashield-log.php:101
+msgid "Fake phone number"
+msgstr ""
+
+#: includes/class-intashield-log.php:102
+msgid "Many links"
+msgstr ""
+
+#: includes/class-intashield-log.php:103
+msgid "Same text as known spam"
+msgstr ""
+
+#: includes/class-intashield-log.php:104
+msgid "Same text sent to many sites"
+msgstr ""
+
+#: includes/class-intashield-plugin.php:194
+msgid "Your message couldn't be sent. Please try again."
+msgstr ""
+
+#: includes/class-intashield-plugin.php:216
+msgid "WooCommerce login"
+msgstr ""
+
+#: includes/class-intashield-plugin.php:217
+msgid "WooCommerce registration"
+msgstr ""
+
+#: includes/class-intashield-plugin.php:218
+msgid "WooCommerce lost password"
+msgstr ""
+
+#: includes/class-intashield-plugin.php:219
+msgid "WooCommerce checkout"
+msgstr ""
+
+#: includes/class-intashield-plugin.php:220
+msgid "Custom form"
+msgstr ""
+
+#. translators: %s: product name
+#: includes/class-intashield-plugin.php:237
+#, php-format
+msgid "We use %s to protect forms on this site (such as comments, login and contact forms) from spam. It is provided by Intastellar Solutions and runs on servers in the EU (Frankfurt, Germany)."
+msgstr ""
+
+#: includes/class-intashield-plugin.php:238
+msgid "When you open a page with a protected form, your browser loads a small script from analytics.consentsmanagement.com. It solves a small calculation in the background. It sets no cookies and stores nothing on your device. Mouse and keyboard use is reduced to counts in your browser; what you type is not recorded."
+msgstr ""
+
+#: includes/class-intashield-plugin.php:239
+msgid "When you send the form, this website sends a single-use token and the text of the form to Intastellar to check whether it is spam. Passwords and payment details are never sent. The text is checked in memory and not stored; only a similarity fingerprint is kept, from which the text cannot be rebuilt, so that the same spam is recognised when it is sent again."
+msgstr ""
+
+#: includes/class-intashield-plugin.php:240
+msgid "Your IP address is only kept as a hash that changes every day, for rate limiting, and is deleted after 30 days."
+msgstr ""
+
+#: includes/class-intashield-plugin.php:241
+msgid "The spam check is designed to work without a cookie consent."
+msgstr ""
+
+#. translators: %s: link to Intastellar's privacy policy
+#: includes/class-intashield-plugin.php:250
+#, php-format
+msgid "Intastellar privacy policy: %s"
+msgstr ""
+
+#. translators: 1: product name, 2: reason codes
+#: includes/integrations/class-intashield-cf7.php:112
+#, php-format
+msgid "%1$s blocked this submission: %2$s"
+msgstr ""
+
+#: includes/integrations/class-intashield-comments.php:69
+msgid "Comment Submission Failure"
+msgstr ""
